@@ -40,7 +40,7 @@ permalink: /research/
 
 - [**Sequencing Extended Monetary Policies at the Effective Lower Bound** (2021)](https://www.bankofcanada.ca/wp-content/uploads/2021/07/sdp2021-10.pdf) with Tudor Schlanger, Lena Suchanek, Joel Wagner and Yang Zhang, **Bank of Canada Staff Discussion Paper** 2021-10
 
-- [**Occasionally Binding Constraints in Large Models: A Review of Solution Methods** (2021)](https://www.bankofcanada.ca/wp-content/uploads/2021/03/sdp2021-5.pdf)**Bank of Canada Staff Discussion Paper** 2021-5
+- [**Occasionally Binding Constraints in Large Models: A Review of Solution Methods** (2021)](https://www.bankofcanada.ca/wp-content/uploads/2021/03/sdp2021-5.pdf) **Bank of Canada Staff Discussion Paper** 2021-5
 
 - [**Weakness in Non-Commodity Exports: Demand versus Supply Factors** (2018)](https://www.bankofcanada.ca/wp-content/uploads/2018/08/san2018-28.pdf) with José Dorich & Vadym Lepetyuk, **Bank of Canada Staff Analytical Note** 2018-28
 
