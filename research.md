@@ -6,8 +6,6 @@ permalink: /research/
 
 ## Current Projects
 
-- **Macroeconomic Impacts of the Transition to Net Zero in Small Open Economies: A Case Study for Canada**  (with Tatjana Dahlhaus, Madan Ghosh, Yena Joo, Stephen Murchison, Genevieve Nelson, Rachit Lumb, Alexander Ueberfeldt, Raven Wheesk, Yinxi Xie, and Yang Zhang)  _R&R at Journal of Financial Stability_ [<a href="https://www.st-andrews.ac.uk/~wwwecon/repecfiles/econdp/2604.pdf" target="_blank" rel="noopener">working paper version</a>]
-
 - **Beyond monetary policy: Macroprudential responses to inflationary shocks** (with Diana Lima, Paul Levine, Duarte Maia and Stelios Tsiaras) [<a href="https://www.bportugal.pt/paper/beyond-monetary-policy-macroprudential-responses-inflationary-shocks" target="_blank" rel="noopener">working paper version</a>]
 
 - **Test the Stress: the role of the interest rate stress in the DSTI constraint in a high interest rate environment** (with Diana Lima, Duarte Maia and Ivan De Lorenzo Buratta)
@@ -20,6 +18,9 @@ permalink: /research/
 
 
 ## Publications
+
+
+- **Macroeconomic Impacts of the Transition to Net Zero in Small Open Economies: A Case Study for Canada (forthcoming)**  with Tatjana Dahlhaus, Madan Ghosh, Yena Joo, Stephen Murchison, Genevieve Nelson, Rachit Lumb, Alexander Ueberfeldt, Raven Wheesk, Yinxi Xie, and Yang Zhang **Journal of Financial Stability** [<a href="https://www.st-andrews.ac.uk/~wwwecon/repecfiles/econdp/2604.pdf" target="_blank" rel="noopener">working paper version</a>]
 
 - <a href="https://www.ijcb.org/journal/v22n1/does-sequence-matter-interest-rates-quantitative-easing-or-forward-guidance" target="_blank" rel="noopener"><strong>Does the sequence matter: interest rates, quantitative easing or forward guidance?</strong> (2026)</a> with Tudor Schlanger, Lena Suchanek, Joel Wagner and Yang Zhang, **International Journal of Central Banking**, 22(1) [<a href="https://www.st-andrews.ac.uk/~wwwecon/repecfiles/econdp/2501.pdf" target="_blank" rel="noopener">working paper version</a>]
 
