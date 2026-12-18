@@ -16,6 +16,8 @@ permalink: /research/
 
 - **Budgets Under Pressure: How Rigidities Impact Fiscal Multipliers** (with John León-Díaz, Oscar Valencia, and Sarah Zubairy)
 
+- **Labour Market Tightness and Inflation in Canada: Evidence from a Search and Matching Model** (with Fares Bounajm and Yang Zhang)
+
 
 ## Publications
 
