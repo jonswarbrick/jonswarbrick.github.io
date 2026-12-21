@@ -18,6 +18,7 @@ permalink: /research/
 
 - **Labour Market Tightness and Inflation in Canada: Evidence from a Search and Matching Model** (with Fares Bounajm and Yang Zhang)
 
+- **Prima: The Bank of Canada's New Projection and Policy-Analysis Model** (with Sergio Alves, Vivian Chu, Martin Harding, Yena Joo, Martin Kuncl, Dmitry Matveev, Chris Naubert, Francis Niyomwungere, Tolga Özden, Youngmin Park, Hassan Raisei, Ali Rouhghalandari, Mamoon Ul Kader and Yang Zhang)
 
 ## Publications
 
