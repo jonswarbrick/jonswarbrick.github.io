@@ -39,7 +39,7 @@ permalink: /research/
 
 ## Working Papers
 
-- [**Beyond monetary policy: Macroprudential responses to inflationary shocks** (2026)](https://www.bportugal.pt/paper/beyond-monetary-policy-macroprudential-responses-inflationary-shocks) with Diana Lima, Paul Levine, Duarte Maia and Stylianos Tsiaras, **Banco de Portugal Working Paper** 2026-09
+- [**Beyond monetary policy: Macroprudential responses to inflationary shocks** (2026)](https://www.bportugal.pt/paper/beyond-monetary-policy-macroprudential-responses-inflationary-shocks) with Diana Lima, Paul Levine, Duarte Maia and Stelios Tsiaras, **Banco de Portugal Working Paper** 2026-09
 
 - [**Sequencing Extended Monetary Policies at the Effective Lower Bound** (2021)](https://www.bankofcanada.ca/wp-content/uploads/2021/07/sdp2021-10.pdf) with Tudor Schlanger, Lena Suchanek, Joel Wagner and Yang Zhang, **Bank of Canada Staff Discussion Paper** 2021-10
 
